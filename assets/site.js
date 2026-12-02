@@ -4,11 +4,12 @@
 (function () {
   'use strict';
 
-  /* Where sign-ups go. With `action` empty the form writes an email in the visitor's own mail app.
-     To store them in a Google Form instead, paste its formResponse address and the question's entry id. */
+  /* Where sign-ups go: a one-question Google Form ("Pillion testers") in the developer account. The visitor never
+     sees it; the page's own box posts to it. With `action` empty the form writes an email in the visitor's own
+     mail app instead. */
   var SIGNUP = {
-    action: '',
-    fields: { gmail: '' },
+    action: 'https://docs.google.com/forms/d/e/1FAIpQLScR6ZZM0Iixqy_AgNtdbyPSpf_616t-FJnUwGzg4RqHMBW1qA/formResponse',
+    fields: { gmail: 'entry.680287515' },
     email: 'projects.redman@gmail.com'
   };
 
@@ -189,7 +190,7 @@
     var button = form.querySelector('button[type="submit"]');
     var box = form.elements.gmail;
     var stored = !!SIGNUP.action;
-    how.textContent = stored ? '' : 'This opens your mail app with a one-line message. Press send there and you are on the list.';
+    how.textContent = stored ? 'It goes to a private list that only I can open.' : 'This opens your mail app with a one-line message. Press send there and you are on the list.';
     if (!stored) button.textContent = 'Sign up by email';
 
     var say = function (text, bad) { status.textContent = text; status.classList.toggle('bad', !!bad); };
