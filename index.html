@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pillion: your turn, counted down to 0 m</title>
+<meta name="description" content="Pillion puts turn-by-turn on your motorcycle's own dash, from navigation built into the app. The phone stays in your pocket. Android, for KTM and Husqvarna bikes with the 5-inch connected dash. Testers wanted.">
+<meta name="theme-color" content="#0B0E14">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pillion: your turn, counted down to 0 m">
+<meta property="og:description" content="Turn-by-turn on your bike's own dash, with the phone in your pocket. Testers wanted.">
+<meta property="og:image" content="https://ManojReddy999.github.io/pillion/assets/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://ManojReddy999.github.io/pillion/">
+<link rel="canonical" href="https://ManojReddy999.github.io/pillion/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/icon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- The dash's own turn arrow, as the app draws it from a photo of the real display. -->
+    <symbol id="arrow-left" viewBox="0 0 54 62">
+      <path d="M43.2 62V18.6M48.6 18.6H18.4" fill="none" stroke="currentColor" stroke-width="10.8"/>
+      <path d="M0 18.6 22.7 0v37.2Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="arrow-right" viewBox="0 0 54 62">
+      <path d="M10.8 62V18.6M5.4 18.6H35.6" fill="none" stroke="currentColor" stroke-width="10.8"/>
+      <path d="M54 18.6 31.3 0v37.2Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="flag" viewBox="0 0 3 3">
+      <path d="M0 0h1v1H0zM2 0h1v1H2zM1 1h1v1H1zM0 2h1v1H0zM2 2h1v1H2z" fill="currentColor"/>
+    </symbol>
+    <symbol id="lockup" viewBox="0 0 413.74 134">
+      <path d="M74.24 3 2 40.8l35.18 6.37Z" fill="currentColor" stroke="currentColor" stroke-width="3.33" stroke-linejoin="round"/>
+      <path d="M69.63 22.29 44.95 100 32.58 66.46Z" fill="#FF7A1A" stroke="#FF7A1A" stroke-width="3.33" stroke-linejoin="round"/>
+      <g transform="translate(100.24 0)" fill="currentColor">
+        <path d="M0 45.46 15 40v90H0ZM78.5 45.46 93.5 40v60h-15ZM78.5 27.5v-12l15-5.5v12ZM104.5 15.46l15-5.46v90h-15ZM130.5 15.46l15-5.46v90h-15ZM156.5 45.46l15-5.46v60h-15ZM156.5 27.5v-12l15-5.5v12ZM253.5 45.46l15-5.46v60h-15Z"/>
+        <path fill-rule="evenodd" d="M7.5 70a30 30 0 1 0 60 0 30 30 0 1 0-60 0ZM22.5 70a15 15 0 1 0 30 0 15 15 0 1 0-30 0Z"/>
+        <path fill-rule="evenodd" d="M182.5 70a30 30 0 1 0 60 0 30 30 0 1 0-60 0ZM197.5 70a15 15 0 1 0 30 0 15 15 0 1 0-30 0Z"/>
+        <path d="M253.5 70a30 30 0 0 1 60 0v30h-15V70a15 15 0 0 0-30 0Z"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="top wrap">
+    <a class="brand" href="#" aria-label="Pillion, top of the page"><svg viewBox="0 0 413.74 134" role="img" aria-hidden="true"><use href="#lockup"/></svg></a>
+    <nav aria-label="Sections">
+      <a href="#dash">On the dash</a>
+      <a href="#pocket">In your pocket</a>
+      <a href="#bikes">Bikes</a>
+      <a class="pill" href="#testers">Become a tester</a>
+    </nav>
+</header>
+
+<main id="main">
+<div class="sky sky-night">
+  <section class="hero wrap" aria-labelledby="h-hero">
+    <div class="hero-text">
+      <h1 id="h-hero">Your turn,<br>counted down<br>to 0&nbsp;m.</h1>
+      <p class="lede">Pillion puts turn-by-turn on your motorcycle's own dash, from navigation built into the app. The phone stays in your pocket.</p>
+      <p class="actions">
+        <a class="button" href="#testers">Become a tester</a>
+        <a class="quiet-link" href="#bikes">See which bikes</a>
+      </p>
+      <p class="fine">Android. For KTM and Husqvarna bikes with the 5-inch connected dash. In testing now, in India.</p>
+    </div>
+    <figure class="hero-dash">
+      <div class="dash dash-xl" data-dash="ride" role="img" aria-label="A dash counting down to a left turn: 50 metres, 40, 30, 20, 10, 0, with the next turn, right in 40 metres, on the line below."></div>
+      <figcaption>What Pillion sends, in the layout of the dash's navigation display.</figcaption>
+    </figure>
+  </section>
+</div>
+
+<div class="sky sky-blue-hour" id="dash">
+  <section class="wrap split" aria-labelledby="h-fifty">
+    <div class="prose">
+      <h2 id="h-fifty">The last 50 metres are where you need it.</h2>
+      <p>Most apps that put Google Maps on this dash copy the phone's notification. On the ones I tried, the last distance I saw was 50&nbsp;m. At 40&nbsp;km/h that is four or five seconds before the turn, and then nothing.</p>
+      <p>Pillion runs the navigation itself. It knows the real distance about once a second and sends that to the dash: 50, 40, 30, 20, 10, 0.</p>
+    </div>
+    <div class="scrub" data-scrub>
+      <div class="pair">
+        <figure>
+          <figcaption>Copied from the phone's notification</figcaption>
+          <div class="dash" data-dash-static="copied"></div>
+        </figure>
+        <figure>
+          <figcaption class="ours">Pillion</figcaption>
+          <div class="dash" data-dash-static="ours"></div>
+        </figure>
+      </div>
+      <label class="ride" for="ride">
+        <span class="ride-label">Ride up to the turn</span>
+        <input id="ride" type="range" min="0" max="120" step="1" value="0" aria-valuetext="120 metres to the turn">
+        <span class="ride-ends"><span>120 m away</span><output for="ride" data-scrub-out>120 m to go</output><span>the turn</span></span>
+      </label>
+      <p class="fine">The left dash shows what I saw on the mirroring apps I tried. Riders' reviews of such apps describe a dash still saying 20 to 50&nbsp;m at the turn.</p>
+    </div>
+  </section>
+
+  <section class="wrap split flip" aria-labelledby="h-next">
+    <div class="prose">
+      <h2 id="h-next">The turn after this one is already there.</h2>
+      <p>In a town you do not know, the next turn is often right after this one: left, then right 40&nbsp;m later. See only one turn at a time and you are stuck past the second.</p>
+      <p>Pillion writes the turn after this one on the dash's second line. You have read both before you lean into the first, and the moment you are through it, the second becomes the arrow.</p>
+    </div>
+    <figure class="single">
+      <div class="dash dash-lg mark-next" data-dash="next" role="img" aria-label="A dash showing a left turn in 20 metres with 'Right in 40m' on the second line; after the turn, the arrow becomes that right turn."></div>
+    </figure>
+  </section>
+
+  <section class="wrap" aria-labelledby="h-also">
+    <h2 id="h-also" class="narrow">What else reaches the dash.</h2>
+    <div class="trio">
+      <figure>
+        <div class="dash" data-dash="message" role="img" aria-label="A message scrolling along the bottom of the dash: Anna: Save me a spot at the top."></div>
+        <figcaption><strong>Messages</strong> from the apps you choose, along the bottom of the dash, sixteen characters at a time.</figcaption>
+      </figure>
+      <figure>
+        <div class="dash" data-dash="call" role="img" aria-label="The dash showing an incoming call from Ravi."></div>
+        <figcaption><strong>Calls.</strong> See who is ringing, and answer with the bike's <kbd>Set</kbd> button or silence it from the handlebar.</figcaption>
+      </figure>
+      <figure>
+        <div class="dash" data-dash="blink" role="img" aria-label="The turn arrow blinking as the turn comes close."></div>
+        <figcaption><strong>A blinking arrow</strong> when the turn is a few seconds away, if you switch it on. No number to read.</figcaption>
+      </figure>
+    </div>
+  </section>
+</div>
+
+<div class="sky sky-dawn" id="pocket">
+  <section class="wrap" aria-labelledby="h-pocket">
+    <div class="prose wide">
+      <h2 id="h-pocket">Meanwhile, in your pocket.</h2>
+      <p>The phone finds the way, watches over you, and remembers the ride.</p>
+    </div>
+    <ul class="phones" tabindex="0" aria-label="Screens from the app">
+      <li>
+        <p><strong>Where to?</strong> Search, Home, fuel nearby and saved places. Two-wheeler routes, without tolls or highways if you like.</p>
+        <img class="phone" src="assets/img/home-day.webp" width="720" height="1560" loading="lazy" alt="Pillion's home screen by day: the bike linked, a chain lube reminder, the odometer, this morning's ride and a search box.">
+      </li>
+      <li>
+        <p><strong>Are you OK?</strong> After a hard knock the phone asks. No answer in 30 seconds, and it texts your emergency contact where you are.</p>
+        <img class="phone" src="assets/img/crash.webp" width="720" height="1560" loading="lazy" alt="The crash alert screen: 'Are you OK?' with a 30 second countdown and a large 'I'm OK' button.">
+      </li>
+      <li>
+        <p><strong>Every ride, told back.</strong> The route, the distance and the time, with a score for braking, throttle and pace.</p>
+        <img class="phone" src="assets/img/ride.webp" width="720" height="1560" loading="lazy" alt="A recorded ride: a morning ride of 21.2 km under a dawn sky, scored 90.">
+      </li>
+      <li>
+        <p><strong>A garage that counts.</strong> Chain lube, service, insurance and pollution certificate, with the kilometres added up for you.</p>
+        <img class="phone" src="assets/img/garage.webp" width="720" height="1560" loading="lazy" alt="The garage screen: a drawing of the bike, 4,612 km, and reminders for chain lube, insurance, service and the pollution certificate.">
+      </li>
+      <li>
+        <p><strong>Bright by day, dark at night.</strong> The app follows the sky, and so does this page.</p>
+        <img class="phone" src="assets/img/home-night.webp" width="720" height="1560" loading="lazy" alt="Pillion's home screen in its night look.">
+      </li>
+    </ul>
+  </section>
+</div>
+
+<div class="sky sky-morning" id="bikes">
+  <section class="wrap" aria-labelledby="h-bikes">
+    <div class="prose wide">
+      <h2 id="h-bikes">Which bikes.</h2>
+      <p>Pillion talks to one dash: the 5-inch colour TFT with built-in Bluetooth that arrived with the current KTM 390 Duke in late 2023 and has spread across the smaller KTMs and Husqvarnas since. If your bike's own app can show turns on that screen, Pillion very likely can too.</p>
+    </div>
+    <div class="bikes">
+      <div class="col">
+      <div class="tier t1">
+        <h3><span class="mark mark-yes" aria-hidden="true"></span>Ridden with it</h3>
+        <ul>
+          <li><b>KTM 390 Adventure</b> <span>2025 on, sold elsewhere as the 390 Adventure S. My own bike.</span></li>
+        </ul>
+      </div>
+      <div class="tier t3">
+        <h3><span class="mark mark-maybe" aria-hidden="true"></span>Probably, not checked</h3>
+        <ul>
+          <li><b>KTM 250 Adventure</b> <span>2025 on</span></li>
+          <li><b>KTM 250 Duke with the LCD dash</b> <span>the current generation, 2023 and 2024</span></li>
+          <li><b>KTM 125 Duke, RC 160, RC 200</b> <span>the TFT models</span></li>
+          <li><b>Husqvarna Svartpilen 250, Vitpilen 250</b> <span>2024 on</span></li>
+          <li><b>KTM 390 Enduro R, 390 SMC R</b> <span>a smaller 4.2-inch screen</span></li>
+        </ul>
+      </div>
+      </div>
+      <div class="col">
+      <div class="tier t2">
+        <h3><span class="mark mark-same" aria-hidden="true"></span>Same dash, waiting for its first tester</h3>
+        <ul>
+          <li><b>KTM 390 Duke</b> <span>the current generation, on sale since late 2023</span></li>
+          <li><b>KTM 390 Adventure X</b> <span>2025 on, with the TFT</span></li>
+          <li><b>KTM 250 Duke</b> <span>the current generation with the TFT, late 2024 on</span></li>
+          <li><b>KTM 200 Duke</b> <span>with the TFT</span></li>
+          <li><b>KTM 160 Duke</b> <span>the TFT variant</span></li>
+          <li><b>Husqvarna Svartpilen 401, Vitpilen 401</b> <span>2024 on</span></li>
+        </ul>
+      </div>
+      <div class="tier t4">
+        <h3><span class="mark mark-no" aria-hidden="true"></span>Not these, for now</h3>
+        <ul>
+          <li><b>Older dashes that use KTM MY RIDE</b> <span>such as the 390 Adventure up to 2024 and the previous generation of the 390 Duke</span></li>
+          <li><b>The 790, 890, 990, 1290 and 1390, and the Norden 901</b> <span>a different connectivity unit</span></li>
+        </ul>
+      </div>
+      </div>
+    </div>
+    <p class="fine onlight">Only the first has been ridden with Pillion. The rest comes from the makers' launch material and reviews, and from other apps that talk to the same dash. If yours is on the second or third list, you are exactly who I am looking for.</p>
+  </section>
+</div>
+
+<div class="sky sky-day" id="testers">
+  <section class="wrap split" aria-labelledby="h-testers">
+    <div class="prose">
+      <h2 id="h-testers">Testers wanted.</h2>
+      <p>I ride a 390 Adventure, and I built Pillion because I was tired of a dash that said 50&nbsp;m when I was already at the turn. Before an app can go public, Google asks for two weeks of testing with real people. I am looking for about 20 riders.</p>
+      <ol class="steps">
+        <li>Leave the Google address you use on your Android phone.</li>
+        <li>I add you to the test and send you the Play Store link.</li>
+        <li>Install it, pair your bike once while parked, and ride.</li>
+        <li>Keep it for 14 days and tell me what breaks.</li>
+      </ol>
+      <p class="fine onlight">You need Android 8 or later. For now the test is open in India; sign up from elsewhere and I will write when your country opens.</p>
+    </div>
+
+    <form class="signup" id="signup" novalidate>
+      <h3>Join the test</h3>
+      <div class="field">
+        <label for="f-gmail">The Google address on your Android phone</label>
+        <input id="f-gmail" name="gmail" type="email" autocomplete="email" inputmode="email" placeholder="you@gmail.com" required aria-describedby="h-gmail">
+        <p class="hint" id="h-gmail">Usually your Gmail. The Play Store test is opened to this address, and that is all I need.</p>
+      </div>
+      <button class="button" type="submit">Sign me up</button>
+      <p class="hint" data-signup-how></p>
+      <p class="status" role="status" aria-live="polite" data-signup-status></p>
+    </form>
+  </section>
+
+  <section class="wrap faq" aria-labelledby="h-faq">
+    <h2 id="h-faq">Fair questions.</h2>
+    <div class="qa">
+      <details>
+        <summary>Is this made by KTM?</summary>
+        <p>No. Pillion is an independent app. It is not made, endorsed or supported by KTM or Husqvarna.</p>
+      </details>
+      <details>
+        <summary>Can it change anything on my bike?</summary>
+        <p>No. It sends arrows and text to the dash's navigation display over Bluetooth, and reads the handlebar buttons for calls. It does not touch the engine, the brakes or any riding setting.</p>
+      </details>
+      <details>
+        <summary>Do I need Google Maps running?</summary>
+        <p>No. You search and start the ride in Pillion. The directions come from Google's navigation inside the app, so there is no notification to copy and none to break.</p>
+      </details>
+      <details>
+        <summary>What does it cost?</summary>
+        <p>Nothing while it is in testing. The price after launch is not set yet.</p>
+      </details>
+      <details>
+        <summary>Is there an iPhone version?</summary>
+        <p>Not yet. Pillion is for Android 8 and later.</p>
+      </details>
+      <details>
+        <summary>What happens to what I type here, and what does the app keep?</summary>
+        <p>Your address is used to add you to the test and to ask how it went, and for nothing else. The app has no account and no ads. Your rides, garage and settings stay on your phone; searches and routes go to Google to be answered. The <a href="privacy.html">privacy policy</a> has all of it.</p>
+      </details>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <svg class="brand-foot" viewBox="0 0 413.74 134" role="img" aria-label="Pillion"><use href="#lockup"/></svg>
+    <p>Pillion is an independent app. It is not made, endorsed or supported by KTM AG or Husqvarna Motorcycles. KTM and Husqvarna are trademarks of their owners and are used here only to say which motorcycles the app works with. Set it up while parked and keep your eyes on the road.</p>
+    <p class="foot-links"><a href="privacy.html">Privacy policy</a><a href="mailto:projects.redman@gmail.com">projects.redman@gmail.com</a><span>Red Projects, 2026</span></p>
+  </div>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
