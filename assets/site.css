@@ -92,16 +92,12 @@ kbd { font-family: var(--text); font-size: .85em; font-weight: 600; border: 1px 
 .sky-night > .hero { display: grid; gap: clamp(36px, 6vw, 72px); align-items: center; padding-top: clamp(120px, 16vw, 190px);
   padding-bottom: clamp(64px, 9vw, 120px); min-height: min(100svh, 900px); }
 @media (min-width: 940px) { .sky-night > .hero { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); } }
-.hero-show { position: relative; margin: 0 0 76px; justify-self: center; width: min(62vw, 270px); }
+.hero-show { margin: 0; justify-self: center; width: min(66vw, 290px); }
 .hero-show .phone { margin-top: 0; border-radius: 34px; border-width: 7px; box-shadow: 0 40px 90px rgba(0, 0, 0, .6); }
-.hero-show .dash { position: absolute; left: -16%; bottom: -58px; font-size: 14px; width: 16.4em;
-  box-shadow: 0 0 0 1px rgba(214, 236, 238, .10), 0 26px 60px rgba(0, 0, 0, .7); }
-.hero-show figcaption { position: absolute; left: -16%; right: -16%; top: calc(100% + 70px); font-size: .85rem; color: var(--muted); text-align: center; }
-@media (min-width: 940px) {
-  .hero-show { width: 310px; justify-self: end; margin: 0 6% 84px 0; }
-  .hero-show .dash { left: -74%; bottom: -34px; font-size: clamp(16px, 1.45vw, 19px); }
-  .hero-show figcaption { left: -74%; right: 0; top: calc(100% + 52px); }
-}
+@media (min-width: 940px) { .hero-show { width: 330px; } }
+.duo { margin: 0; display: flex; justify-content: center; align-items: flex-start; gap: clamp(12px, 2vw, 22px); }
+.duo .phone { width: min(46%, 250px); margin-top: 0; border-radius: 26px; border-width: 5px; box-shadow: 0 30px 70px rgba(0, 0, 0, .5); }
+.duo .phone + .phone { margin-top: 52px; }
 .hero-dash { margin: 0; justify-self: center; width: 100%; max-width: 620px; }
 .hero-dash figcaption { font-size: .85rem; color: var(--muted); margin-top: 14px; text-align: center; }
 .hero-dash .dash { margin-inline: auto; box-shadow: 0 0 0 1px rgba(214, 236, 238, .06), 0 40px 90px rgba(0, 0, 0, .55), 0 0 120px rgba(120, 190, 200, .08); }
@@ -185,6 +181,8 @@ input[type="range"]::-moz-range-thumb { width: 16px; height: 16px; border-radius
   .phones { overflow: visible; margin-inline: 0; padding-inline: 0; }
   .phones li { flex: 1 1 0; }
   .phones li:nth-child(even) { margin-top: 56px; }
+  .phones.four { justify-content: center; }
+  .phones.four li { flex: 0 1 236px; }
 }
 
 /* ---------- bikes ---------- */

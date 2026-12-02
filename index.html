@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pillion: your turn, counted down to 0 m</title>
-<meta name="description" content="Pillion has Google Maps built in: search a place and navigate in the app, and every turn shows on your motorcycle's own dash. The phone stays in your pocket. Android, for KTM and Husqvarna bikes with the 5-inch connected dash. Testers wanted.">
+<title>Pillion: your turns on your bike's dash, crash alert, rides and a garage</title>
+<meta name="description" content="Pillion rides with you. It puts your turns on your motorcycle&#39;s own dash, so the phone stays in your pocket, and it keeps an eye on you, your rides and your bike. Android, for KTM and Husqvarna bikes with the 5-inch connected dash. Testers wanted.">
 <meta name="theme-color" content="#0B0E14">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Pillion: your turn, counted down to 0 m">
-<meta property="og:description" content="Turn-by-turn on your bike's own dash, with the phone in your pocket. Testers wanted.">
+<meta property="og:title" content="Pillion rides with you">
+<meta property="og:description" content="Your turns on your bike's own dash, plus crash alert, ride stats and a garage. Android. Testers wanted.">
 <meta property="og:image" content="https://manojreddy999.github.io/pillion/assets/img/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -55,6 +55,7 @@
 <header class="top wrap">
     <a class="brand" href="#" aria-label="Pillion, top of the page"><svg viewBox="0 0 413.74 134" role="img" aria-hidden="true"><use href="#lockup"/></svg></a>
     <nav aria-label="Sections">
+      <a href="#maps">Where to</a>
       <a href="#dash">On the dash</a>
       <a href="#pocket">In your pocket</a>
       <a href="#bikes">Bikes</a>
@@ -66,8 +67,8 @@
 <div class="sky sky-night">
   <section class="hero wrap" aria-labelledby="h-hero">
     <div class="hero-text">
-      <h1 id="h-hero">Your turn,<br>counted down<br>to 0&nbsp;m.</h1>
-      <p class="lede">Pillion has Google Maps built in. Search a place and start the ride in the app, and every turn shows on your motorcycle's own dash. The phone stays in your pocket.</p>
+      <h1 id="h-hero">Pillion rides<br>with you.</h1>
+      <p class="lede">It puts your turns on your motorcycle's own dash, so the phone stays in your pocket, and it keeps an eye on you, your rides and your bike.</p>
       <p class="actions">
         <a class="button" href="#testers">Become a tester</a>
         <a class="quiet-link" href="#bikes">See which bikes</a>
@@ -75,17 +76,27 @@
       <p class="fine">Android. For KTM and Husqvarna bikes with the 5-inch connected dash. In testing now, in India.</p>
     </div>
     <figure class="hero-show">
-      <img class="phone" src="assets/img/route.webp" width="720" height="1560" alt="Pillion's route screen: a Google map with two two-wheeler routes to a waterfall, 26 minutes and 12 km, with Add a stop, Avoid, Save place and a Start button.">
-      <div class="dash" data-dash="ride" role="img" aria-label="The bike's dash counting down to a left turn: 50 metres, 40, 30, 20, 10, 0, with the next turn, right in 40 metres, on the line below."></div>
-      <figcaption>Search and start in the app. The turns go to the dash.</figcaption>
+      <img class="phone" src="assets/img/home-day.webp" width="720" height="1560" alt="Pillion's home screen: the bike linked, a chain lube reminder, the odometer, this morning's ride, and a 'Where to?' search box.">
     </figure>
   </section>
 </div>
 
-<div class="sky sky-blue-hour" id="dash">
-  <section class="wrap split" aria-labelledby="h-fifty">
+<div class="sky sky-blue-hour">
+  <section class="wrap split" id="maps" aria-labelledby="h-maps">
     <div class="prose">
-      <h2 id="h-fifty">The last 50 metres are where you need it.</h2>
+      <h2 id="h-maps">Where to? Google Maps is built in.</h2>
+      <p>Search any place, pick a two-wheeler route, add a stop if you like, and start. It all happens inside Pillion, with no second app to open.</p>
+      <p>Because the map and the navigation live in the app, nothing is copied from another app's notification. That is why what reaches your dash is exact.</p>
+    </div>
+    <figure class="duo">
+      <img class="phone" src="assets/img/search.webp" width="720" height="1560" loading="lazy" alt="Searching in Pillion: place suggestions, powered by Google, over a map.">
+      <img class="phone" src="assets/img/route.webp" width="720" height="1560" loading="lazy" alt="Pillion's route screen: a Google map with two two-wheeler routes, 26 minutes and 12 km, with Add a stop, Avoid, Save place and a Start button.">
+    </figure>
+  </section>
+
+  <section class="wrap split flip" id="dash" aria-labelledby="h-fifty">
+    <div class="prose">
+      <h2 id="h-fifty">On the dash, your turn is counted down to 0&nbsp;m.</h2>
       <p>Most apps that put Google Maps on this dash copy the phone's notification. On the ones I tried, the last distance I saw was 50&nbsp;m. At 40&nbsp;km/h that is four or five seconds before the turn, and then nothing.</p>
       <p>Pillion has Google Maps built in, so the navigation runs inside the app. It knows the real distance about once a second and sends that to the dash: 50, 40, 30, 20, 10, 0.</p>
     </div>
@@ -109,7 +120,7 @@
     </div>
   </section>
 
-  <section class="wrap split flip" aria-labelledby="h-next">
+  <section class="wrap split" aria-labelledby="h-next">
     <div class="prose">
       <h2 id="h-next">The turn after this one is already there.</h2>
       <p>In a town you do not know, the next turn is often right after this one: left, then right 40&nbsp;m later. See only one turn at a time and you are stuck past the second.</p>
@@ -143,13 +154,9 @@
   <section class="wrap" aria-labelledby="h-pocket">
     <div class="prose wide">
       <h2 id="h-pocket">Meanwhile, in your pocket.</h2>
-      <p>The phone finds the way, watches over you, and remembers the ride.</p>
+      <p>The phone watches over you while you ride, and remembers the ride and the bike afterwards.</p>
     </div>
-    <ul class="phones" tabindex="0" aria-label="Screens from the app">
-      <li>
-        <p><strong>Google Maps, built in.</strong> Search any place, pick a two-wheeler route, add a stop, and go. No other app to open.</p>
-        <img class="phone" src="assets/img/route.webp" width="720" height="1560" loading="lazy" alt="Pillion's route screen: a Google map with two two-wheeler routes, 26 minutes and 12 km, and a Start button.">
-      </li>
+    <ul class="phones four" tabindex="0" aria-label="Screens from the app">
       <li>
         <p><strong>Are you OK?</strong> After a hard knock the phone asks. No answer in 30 seconds, and it texts your emergency contact where you are.</p>
         <img class="phone" src="assets/img/crash.webp" width="720" height="1560" loading="lazy" alt="The crash alert screen: 'Are you OK?' with a 30 second countdown and a large 'I'm OK' button.">
