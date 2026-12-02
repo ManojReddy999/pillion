@@ -218,7 +218,7 @@
       say('Sending…');
       fetch(SIGNUP.action, { method: 'POST', mode: 'no-cors', body: data }).then(function () {
         form.reset();
-        say('You are on the list. I will write to ' + address + ' with the Play Store link.');
+        say('You are on the list. I will write to ' + address + ' from ' + SIGNUP.email + ' with the Play Store link. If it is not in your inbox, look in Spam.');
       }).catch(function () {
         say('That did not send. Check your connection and try again, or write to ' + SIGNUP.email + '.', true);
       }).then(function () { button.disabled = false; });
