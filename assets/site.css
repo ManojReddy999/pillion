@@ -288,6 +288,13 @@ input::placeholder { color: #8892A0; }
 .update h2 + h3 { margin-top: 1.3rem; }
 .update h3 + p { margin-top: .35em; color: var(--day-soft); }
 .update img { width: 100%; height: auto; margin-top: 16px; border-radius: 16px; }
+.update :is(p, img, ol) + p:not([class]) { margin-top: .9em; color: var(--day-soft); }
+/* The numbers on a picture, explained under it. */
+.update-key { list-style: none; counter-reset: key; margin: 20px 0 0; padding: 0; display: grid; gap: 14px; }
+.update-key li { counter-increment: key; position: relative; padding-left: 44px; color: var(--day-soft); }
+.update-key li::before { content: counter(key); position: absolute; left: 0; top: -.05em; width: 28px; height: 28px; border-radius: 50%;
+  background: var(--orange); color: var(--day-ink); font-weight: 700; font-size: .95rem; line-height: 28px; text-align: center; }
+.update-key strong { color: var(--day-ink); }
 .update-outro { margin-top: 3rem; padding-top: 1.4rem; border-top: 1px solid var(--day-line); color: var(--day-soft); }
 
 @media (prefers-reduced-motion: reduce) {
