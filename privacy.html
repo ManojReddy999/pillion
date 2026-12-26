@@ -54,37 +54,39 @@
 
 <h2>What stays on your phone</h2>
 <ul>
-  <li><strong>Your rides:</strong> the routes recorded while you ride, with times and speeds, the place Pillion guided you to, and any name you give a ride. With recording off, only when and how far you rode and, until the day is over and Pillion next runs, where each ride began and ended.</li>
+  <li><strong>Your rides:</strong> the routes recorded while you ride, with times, speeds and height, whether the engine was running if you switch engine sensing on, the place Pillion guided you to, and any name you give a ride. A ride that is not recorded still leaves when and how far you rode, how long you were moving, and how far you got from where the day began. Where it began and ended is kept too, until the day is over and Pillion next runs.</li>
   <li><strong>Your garage:</strong> odometer readings, reminders, fuel fills, and your bike's photo if you add one.</li>
   <li><strong>Your places:</strong> Home, saved places and recent destinations.</li>
-  <li><strong>Your settings:</strong> your name for the dash greeting, the bike you paired, and your emergency contact's name and number.</li>
-  <li><strong>Your papers:</strong> the pictures of your licence, registration, insurance and pollution certificate that you add, and what the app reads off them (such as dates, numbers, your name, date of birth and blood group). They are encrypted on your phone and read on your phone. They leave it only when you share one yourself.</li>
+  <li><strong>Your settings:</strong> your name for the dash greeting, the bike you paired, the apps and headset you chose, and your emergency contact's name and number.</li>
+  <li><strong>Your papers:</strong> the pictures of your licence, registration, insurance and pollution certificate that you add, and what the app reads off them (such as dates, numbers, your name, date of birth and blood group). They are kept encrypted, and read on your phone. They leave it only when you share one yourself; an unencrypted copy then stays in the app's own storage until Pillion has been fully closed and starts again, or you remove the paper. The day each paper runs out is kept with your reminders, which are not encrypted.</li>
   <li><strong>Your subscription:</strong> Google Play's record of the purchase, which plan it is, whether it renews, and when a free week ends.</li>
-  <li><strong>Logs, kept to find faults:</strong> the arrows, distances and times sent to the dash, the handlebar buttons you pressed, and what the phone's sound did while Pillion was looking for your bike or linked to it: when the phone rang or was in a call, the names of your headset and other sound devices, the volume and your speed. No places, no road names, no messages, and not who called.</li>
+  <li><strong>Logs, kept to find faults:</strong> the arrows, distances and times sent to the dash, the handlebar buttons you pressed, when guidance began and ended, and which app a notification came from and when. Also your bike's Bluetooth address and what its dash says about itself, which can include the frame number; the report of the bike data test, if you run it; when the phone rang or was in a call; and what the phone's sound did while Pillion was looking or waiting for your bike, or linked to it: the names of your headset and other sound devices, the volume and your speed. No map positions, no road names, no words of your messages, and not who called.</li>
 </ul>
-<p>None of this is sent to us. Uninstalling the app, or clearing its storage in Android settings, deletes it.</p>
+<p>The app sends none of this to us. We see a log or a report only if you send it to us, and if you subscribe, Google Play shows us the order. Uninstalling the app, or clearing its storage in Android settings, deletes what is on your phone.</p>
 
 <h2>What leaves your phone, and why</h2>
 <ul>
-  <li><strong>To Google, for maps, search and navigation (Google Maps Platform: Navigation SDK, Maps SDK and Places):</strong> your precise location, the text you search for, the places you choose and your routes. Google's navigation and map tools also send Google, on their own, crash reports, diagnostics, device details (such as model and Android version), the app's version, your IP address, how the map is used, and an identifier for the tool that is reset regularly. Google uses this to provide these services and to improve them, as described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
-  <li><strong>To your motorcycle's dashboard, over Bluetooth:</strong> turn directions, your name for the greeting, and the text of messages from the apps you choose (WhatsApp and Google Messages until you change it). They go only to the bike you paired.</li>
+  <li><strong>To Google, for maps, search and navigation (Google Maps Platform: Navigation SDK, Maps SDK and Places):</strong> your precise location, the text you search for or share to Pillion to find a place, the places you choose and your routes. Google's navigation and map tools also send Google, on their own, crash reports, diagnostics, device details (such as model and Android version), the app's version, your IP address, how the map is used, and an identifier for the tool that is reset regularly. Google uses this to provide these services and to improve them, as described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+  <li><strong>To your motorcycle's dashboard, over Bluetooth:</strong> turn directions, your name for the greeting, and the messages and other notices of the apps you choose, with who they are from (WhatsApp and Google Messages until you change it). They go only to the bike you paired.</li>
   <li><strong>To your emergency contact, by SMS:</strong> your name if you gave one, that you may have crashed, and your last known position with its time. Only if crash alert is on, a hard impact is detected, and you do not answer "Are you OK?" within 30 seconds or you tap Send now.</li>
-  <li><strong>To Google, when you scan or read a paper (Google ML Kit):</strong> diagnostics about the tool, such as your phone's model and Android version, the app's version, how long a scan took, the size of the picture, error codes and an identifier for the installation. Not the picture, and not what is written on it.</li>
-  <li><strong>To Google Play, when you subscribe:</strong> the purchase is made and handled by Google Play. The app never sees your payment details.</li>
+  <li><strong>To Google, when you scan or read a paper (Google ML Kit):</strong> diagnostics about the tool, such as your phone's model and Android version, the app's version, how long a scan took, the size of the picture, error codes, an identifier for the installation and, when you scan, one for the device. Not the picture, and not what is written on it.</li>
+  <li><strong>To Google Play, for the subscription:</strong> Pillion asks Google Play whether you have one, and the price. The purchase is made and handled by Google Play. The app never sees your payment details.</li>
+  <li><strong>To whoever you choose, when you tap Share:</strong> a paper, all your recorded rides with their routes, a picture of a ride, the logs, or the bike data report.</li>
 </ul>
 
 <h2>Permissions the app asks for</h2>
 <ul>
-  <li><strong>Location, including in the background:</strong> navigation, crash alert, and recording rides or counting their distance, with the phone in your pocket and the screen off.</li>
-  <li><strong>Nearby devices (Bluetooth):</strong> to talk to your motorcycle's dashboard.</li>
-  <li><strong>Notification access:</strong> to read the notifications of the apps you choose (WhatsApp and Google Messages until you change it), so their messages can be shown on the dash, and the directions of other map apps, if you navigate with one. Messages are not stored. None of it is sent anywhere but the dash.</li>
+  <li><strong>Location, including in the background:</strong> navigation, crash alert, recording rides or counting their distance, sensing the engine if you switch that on, and telling whether you are riding, with the phone in your pocket and the screen off.</li>
+  <li><strong>Nearby devices (Bluetooth):</strong> to find your motorcycle's dashboard and talk to it, to list your headsets so you can choose one for calls, and to note in the logs which sound devices were connected.</li>
+  <li><strong>Notification access:</strong> to read the notifications of the apps you choose (WhatsApp and Google Messages until you change it), so their messages and other notices can be shown on the dash, and the directions of other map apps, if you navigate with one. The words are never saved: the last 30 messages stay in the app's memory while it runs, for the Recent messages page. The words are sent nowhere but the dash. So that you can choose, Pillion reads which apps are on your phone; it keeps only your choice.</li>
   <li><strong>Phone:</strong> to know when a call is ringing, and to answer or silence it from the handlebar.</li>
   <li><strong>SMS:</strong> only to send the crash alert text to your emergency contact. This permission does not let the app read your texts; it sees only the notifications described above.</li>
   <li><strong>Notifications and full-screen alerts:</strong> for ride status, for reminders about your bike and its papers, and for "Are you OK?" after a suspected crash.</li>
+  <li><strong>Running on battery:</strong> so that Android does not stop Pillion while the phone is in your pocket.</li>
 </ul>
 
 <h2>Keeping and deleting data</h2>
-<p>What is on your phone stays until you delete it in the app, clear the app's storage, or uninstall it. We hold no copy, so there is nothing for us to delete. What Google receives is kept and deleted under Google's own policies.</p>
+<p>What is on your phone stays until you delete it in the app, clear the app's storage, or uninstall it; some of it, such as old log lines, goes sooner by itself. When you delete a ride, a small outline of its shape stays in the app's storage, and where it began and ended stays until your next ride is recorded. We hold no copy, except what you have sent us yourself: write to us and we will delete it. What Google receives is kept and deleted under Google's own policies.</p>
 
 <h2>Children</h2>
 <p>Pillion is meant for adult motorcycle riders, 18 and over, and is not directed at children.</p>
