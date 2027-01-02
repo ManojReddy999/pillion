@@ -1,17 +1,8 @@
-/* Pillion's website: the live dash, the ride up to the turn, and the tester sign-up.
+/* Pillion's website: the live dash, and the ride up to the turn.
    No libraries, no trackers. Everything on a dash here follows what the app sends: the distance in tens of metres
    down to 0, the turn after this one in words, a message strip of sixteen characters. */
 (function () {
   'use strict';
-
-  /* Where sign-ups go: a one-question Google Form ("Pillion testers") in the developer account. The visitor never
-     sees it; the page's own box posts to it. With `action` empty the form writes an email in the visitor's own
-     mail app instead. */
-  var SIGNUP = {
-    action: 'https://docs.google.com/forms/d/e/1FAIpQLScR6ZZM0Iixqy_AgNtdbyPSpf_616t-FJnUwGzg4RqHMBW1qA/formResponse',
-    fields: { gmail: 'entry.680287515' },
-    email: 'projects.redman@gmail.com'
-  };
 
   var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var NNBSP = ' ';
@@ -90,7 +81,7 @@
     ride: function () {
       var a = hold(leg('left', 'Silver Oak Rd', 120, 0, 'Right in 40m', '14 min', { strip: null }), 2);
       var b = hold(leg('right', 'Old Estate Rd', 40, 0, 'Left in 300m', '13 min', { strip: null }), 2);
-      var c = leg('left', 'Ridge View Rd', 300, 150, 'Arrive in 1.2km', '13 min');
+      var c = leg('left', 'Ridge View Rd', 300, 150, 'Arrive in 1.2KM', '13 min');
       c.forEach(function (f, i) { f.strip = ticker(MESSAGE, i * 2); });
       return a.concat(b, c);
     },
@@ -102,7 +93,7 @@
   };
   var STILLS = {
     message: { arrow: 'right', road: 'Lake View Rd', dist: 640, next: 'Left in 200m', eta: '9 min' },
-    call: { arrow: 'left', road: 'Mill Rd', dist: 900, next: 'Right in 1.1km', eta: '21 min', strip: 'Ravi: Incoming call' },
+    pause: { arrow: 'left', road: 'Mill Rd', dist: 900, next: 'Right in 1.1KM', eta: '21 min', strip: 'Time for a break' },
     blink: { arrow: 'right', road: 'Old Estate Rd', dist: 30, next: 'Left in 300m', eta: '6 min', blink: true },
     rest: { arrow: 'left', road: 'Silver Oak Rd', dist: 0, next: 'Right in 40m', eta: '14 min' }
   };
@@ -180,48 +171,5 @@
       }, { threshold: 0.6 });
       once.observe(scrub.querySelector('.pair'));
     }
-  }
-
-  /* ---------------------------------------------------------------- sign-up */
-  var form = document.getElementById('signup');
-  if (form) {
-    var status = form.querySelector('[data-signup-status]');
-    var how = form.querySelector('[data-signup-how]');
-    var button = form.querySelector('button[type="submit"]');
-    var box = form.elements.gmail;
-    var stored = !!SIGNUP.action;
-    how.textContent = stored ? 'It goes to a private list that only I can open.' : 'This opens your mail app with a one-line message. Press send there and you are on the list.';
-    if (!stored) button.textContent = 'Sign up by email';
-
-    var say = function (text, bad) { status.textContent = text; status.classList.toggle('bad', !!bad); };
-
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var address = box.value.trim();
-      var bad = !address || !box.checkValidity();
-      box.closest('.field').classList.toggle('bad', bad);
-      box.setAttribute('aria-invalid', bad ? 'true' : 'false');
-      if (bad) {
-        say(address ? 'That address does not look complete.' : 'Type the Google address on your phone first.', true);
-        box.focus();
-        return;
-      }
-      if (!stored) {
-        window.location.href = 'mailto:' + SIGNUP.email + '?subject=' + encodeURIComponent('Pillion tester') +
-          '&body=' + encodeURIComponent('Please add me to the Pillion test. Google address on my phone: ' + address);
-        say('Your mail app should have opened. Send that message and you are on the list. Nothing opened? Write to ' + SIGNUP.email + '.');
-        return;
-      }
-      var data = new FormData();
-      data.append(SIGNUP.fields.gmail, address);
-      button.disabled = true;
-      say('Sending…');
-      fetch(SIGNUP.action, { method: 'POST', mode: 'no-cors', body: data }).then(function () {
-        form.reset();
-        say('You are on the list. I will write to ' + address + ' from ' + SIGNUP.email + ' with the Play Store link. If it is not in your inbox, look in Spam.');
-      }).catch(function () {
-        say('That did not send. Check your connection and try again, or write to ' + SIGNUP.email + '.', true);
-      }).then(function () { button.disabled = false; });
-    });
   }
 })();
